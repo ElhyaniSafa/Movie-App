@@ -1,10 +1,15 @@
-<img width="1281" height="622" alt="image" src="https://github.com/user-attachments/assets/e64b42b0-62d0-40ea-b0b1-917d8e82222c" /><div align="center">
+
+
+<img width="1281" height="618" alt="image" src="https://github.com/user-attachments/assets/bc533dfa-88df-4114-8aa6-8cc5245d6773" />
+
+
+
 
 # 🎬 CinéSearch
 
 **Recherche des films, explore les tendances et consulte chaque fiche en détail, dans une interface inspirée de Netflix.**
+<img width="1281" height="618" alt="image" src="https://github.com/user-attachments/assets/418c810d-f8c3-42c1-a014-8ca1d316381e" />
 
-<img width="1281" height="618" alt="image" src="https://github.com/user-attachments/assets/56505380-5b96-4808-8955-3db446d23648" />
 
 
 
@@ -61,7 +66,8 @@ Ce projet a été réalisé dans le cadre de la formation **Développement Digit
 Le bandeau principal met en avant un film avec son titre, sa note IMDB, son année, sa classification, sa durée et un extrait du synopsis. Deux boutons permettent d'ouvrir la fiche du film ou d'aller vers la recherche. L'arrière-plan est une version floutée de l'affiche, pour garder une ambiance cinéma.
 
 <p align="center">
-<img width="1281" height="622" alt="image" src="https://github.com/user-attachments/assets/21555dc3-99b7-4102-b570-e3ae4d81176e" />
+<img width="1281" height="618" alt="image" src="https://github.com/user-attachments/assets/f404016c-a5d8-4bfc-b059-c1cebbae4f7a" />
+
 
 
 </p>
@@ -71,7 +77,8 @@ Le bandeau principal met en avant un film avec son titre, sa note IMDB, son ann�
 Sous le bandeau, les films sont regroupés par rangées horizontales : les **films en tendance**, puis des sélections thématiques. Chaque rangée se fait défiler à la souris, au doigt ou avec les flèches qui apparaissent au survol. Les cartes grossissent légèrement quand on passe dessus.
 
 <p align="center">
-<img width="1281" height="618" alt="image" src="https://github.com/user-attachments/assets/47ab7a5d-a556-403b-80a8-190fbc64f932" />
+<img width="1284" height="617" alt="image" src="https://github.com/user-attachments/assets/397f75cd-44e9-4ec7-bc7d-cc7e91b1d3c9" />
+
 
 </p>
 
@@ -80,7 +87,8 @@ Sous le bandeau, les films sont regroupés par rangées horizontales : les **fil
 Le formulaire de la page **Films** interroge l'API avec le terme saisi. Les résultats s'affichent sous forme de cartes (affiche, titre, année). Le terme est conservé dans l'URL (`/movies?q=spider`), ce qui permet de revenir aux résultats avec le bouton retour du navigateur ou de partager le lien.
 
 <p align="center">
-<img width="1281" height="622" alt="image" src="https://github.com/user-attachments/assets/ee5f3800-d9fa-4fc5-a863-25e7af7393d1" />
+<img width="1288" height="623" alt="image" src="https://github.com/user-attachments/assets/64c42bcd-1af8-472a-a3b1-2e1fa3035433" />
+
 
 </p>
 
@@ -89,7 +97,10 @@ Le formulaire de la page **Films** interroge l'API avec le terme saisi. Les rés
 Un clic sur une carte ouvre la fiche complète : grande affiche, titre, note IMDB, année, classification, durée, synopsis, genre, acteurs et réalisateur. L'arrière-plan reprend l'affiche en version floutée.
 
 <p align="center">
-<img width="1272" height="607" alt="image" src="https://github.com/user-attachments/assets/9c879607-35d1-4eeb-a1a7-a386e21733ac" />
+<img width="1283" height="614" alt="image" src="https://github.com/user-attachments/assets/31750553-7f42-4c3a-ab41-d5afd5490492" />
+
+
+
 
 </p>
 
@@ -98,7 +109,8 @@ Un clic sur une carte ouvre la fiche complète : grande affiche, titre, note IMD
 Cette page présente l'application, la source des données et les technologies utilisées.
 
 <p align="center">
-![Uploading image.png…]()
+<img width="1298" height="621" alt="image" src="https://github.com/user-attachments/assets/d9fc0287-f170-40f5-a7db-bfbed89fcf15" />
+
 
 
 </p>
