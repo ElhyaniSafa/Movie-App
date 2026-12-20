@@ -1,16 +1,13 @@
-<div align="center">
+<img width="1281" height="622" alt="image" src="https://github.com/user-attachments/assets/e64b42b0-62d0-40ea-b0b1-917d8e82222c" /><div align="center">
 
 # 🎬 CinéSearch
 
 **Recherche des films, explore les tendances et consulte chaque fiche en détail, dans une interface inspirée de Netflix.**
 
-![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-6-CA4245?logo=reactrouter&logoColor=white)
-![OMDb API](https://img.shields.io/badge/API-OMDb-F5C518)
-![Responsive](https://img.shields.io/badge/Design-Responsive-e50914)
+<img width="1281" height="618" alt="image" src="https://github.com/user-attachments/assets/56505380-5b96-4808-8955-3db446d23648" />
 
-<img src="docs/screenshots/home-hero.png" alt="Page d'accueil de CinéSearch avec le film à la une" width="92%">
+
+
 
 </div>
 
@@ -64,7 +61,9 @@ Ce projet a été réalisé dans le cadre de la formation **Développement Digit
 Le bandeau principal met en avant un film avec son titre, sa note IMDB, son année, sa classification, sa durée et un extrait du synopsis. Deux boutons permettent d'ouvrir la fiche du film ou d'aller vers la recherche. L'arrière-plan est une version floutée de l'affiche, pour garder une ambiance cinéma.
 
 <p align="center">
-  <img src="docs/screenshots/home-hero.png" alt="Bandeau principal de la page d'accueil" width="92%">
+<img width="1281" height="622" alt="image" src="https://github.com/user-attachments/assets/21555dc3-99b7-4102-b570-e3ae4d81176e" />
+
+
 </p>
 
 ### 2. Page d'accueil : les rangées de films
@@ -72,7 +71,8 @@ Le bandeau principal met en avant un film avec son titre, sa note IMDB, son ann�
 Sous le bandeau, les films sont regroupés par rangées horizontales : les **films en tendance**, puis des sélections thématiques. Chaque rangée se fait défiler à la souris, au doigt ou avec les flèches qui apparaissent au survol. Les cartes grossissent légèrement quand on passe dessus.
 
 <p align="center">
-  <img src="docs/screenshots/home-rows.png" alt="Rangées de films de la page d'accueil" width="92%">
+<img width="1281" height="618" alt="image" src="https://github.com/user-attachments/assets/47ab7a5d-a556-403b-80a8-190fbc64f932" />
+
 </p>
 
 ### 3. Recherche de films
@@ -80,7 +80,8 @@ Sous le bandeau, les films sont regroupés par rangées horizontales : les **fil
 Le formulaire de la page **Films** interroge l'API avec le terme saisi. Les résultats s'affichent sous forme de cartes (affiche, titre, année). Le terme est conservé dans l'URL (`/movies?q=spider`), ce qui permet de revenir aux résultats avec le bouton retour du navigateur ou de partager le lien.
 
 <p align="center">
-  <img src="docs/screenshots/recherche.png" alt="Page de recherche avec les résultats pour « spider »" width="92%">
+<img width="1281" height="622" alt="image" src="https://github.com/user-attachments/assets/ee5f3800-d9fa-4fc5-a863-25e7af7393d1" />
+
 </p>
 
 ### 4. Fiche détaillée d'un film
@@ -88,7 +89,8 @@ Le formulaire de la page **Films** interroge l'API avec le terme saisi. Les rés
 Un clic sur une carte ouvre la fiche complète : grande affiche, titre, note IMDB, année, classification, durée, synopsis, genre, acteurs et réalisateur. L'arrière-plan reprend l'affiche en version floutée.
 
 <p align="center">
-  <img src="docs/screenshots/details.png" alt="Fiche détaillée d'un film" width="92%">
+<img width="1272" height="607" alt="image" src="https://github.com/user-attachments/assets/9c879607-35d1-4eeb-a1a7-a386e21733ac" />
+
 </p>
 
 ### 5. Page « À propos »
@@ -96,7 +98,9 @@ Un clic sur une carte ouvre la fiche complète : grande affiche, titre, note IMD
 Cette page présente l'application, la source des données et les technologies utilisées.
 
 <p align="center">
-  <img src="docs/screenshots/a-propos.png" alt="Page À propos" width="92%">
+![Uploading image.png…]()
+
+
 </p>
 
 ---
@@ -234,7 +238,7 @@ L'application est alors disponible sur **http://localhost:5173**.
 3. Remplace la clé dans `src/api.js` :
 
 ```js
-const API_KEY = "ta-cle-ici";
+
 ```
 
 > **Bonne pratique :** une clé publiée sur un dépôt public peut être utilisée par d'autres personnes. Pour un projet en production, stocke-la dans un fichier `.env` non versionné.
